@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #00050d;
+    color: white;
+}
+
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background-color: #00050d;   /* ✅ darker like real */
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    font-weight: bold;
+    font-size: 19px;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links li {
+    color: white;   /* ✅ pure white */
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.nav-links .active {
+    color: white;
+}
+
+.divider {
+    color: #555;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon {
+    cursor: pointer;
+}
+
+.lang {
+    cursor: pointer;
+}
+
+.profile {
+    background: #1f2933;
+    padding: 6px 10px;
+    border-radius: 50%;
+}
+
+.join-btn {
+    background-color: #0f79af;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* HERO SECTIONS */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    padding-left: 90px;   /* 🔥 slightly more left space */
+    padding-top: 110px;   /* 🔥 not too low */
+}
+
+/* FIRST IMAGE */
+.hero1 {
+    background:
+    linear-gradient(to right,
+        #000 0%,
+        #000 45%,     /* 🔥 solid black till center */
+        rgba(0,0,0,0.6) 60%,
+        rgba(0,0,0,0.2) 70%,
+        rgba(0,0,0,0) 80%
+    ),
+    url("https://m.media-amazon.com/images/G/31/AmazonVideo/2019/MLP.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero2 {
+    background:
+    linear-gradient(to right,
+        #000 0%,
+        #000 45%,     /* 🔥 same here */
+        rgba(0,0,0,0.6) 60%,
+        rgba(0,0,0,0.2) 70%,
+        rgba(0,0,0,0) 80%
+    ),
+    url("https://m.media-amazon.com/images/G/31/AmazonVideo/2021/X-site/MLP/TVOD/TVOD_MLP_Right.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+.content {
+    max-width: 600px;   /* 🔥 controlled width like real */
+}
+
+.content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    max-width: 550px;
+}
+
+.btn-white {
+    background: #ffffff;
+    color: #000;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* SUBSCRIPTION SECTION */
+.subscriptions {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 60px;
+}
+
+.left {
+    width: 40%;
+}
+
+.left h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 18px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 170px);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(135deg, #1f3f73, #0f79af);
+    height: 110px;
+    border-radius: 15px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* IMAGE INSIDE CARD */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* 🔥 KEY LINE */
+    border-radius: 15px;
+}
